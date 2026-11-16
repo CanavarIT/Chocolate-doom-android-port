@@ -1,3 +1,5 @@
+# the project has moved to this location https://github.com/CanavarIT/CookieDoom I advise you to download it from there
+
 # Chocolate Doom 3.1.1 — Android Port
 
 A port of the classic [Chocolate Doom](https://www.chocolate-doom.org/) 3.1.1 to Android, with a virtual gamepad and full touch controls. Built entirely by hand: SDL2, SDL2_mixer, and the Doom engine itself were all compiled on-device through Android NDK 29 for arm64.
